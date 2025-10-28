@@ -72,3 +72,21 @@ void constant(){
         }
     }
 }
+
+void change(int p, char *res){
+    if(strcmp(arr[p].res,arr[i].op1)==0){
+        strcpy(arr[i].op1,res);
+    }
+    else if(strcmp(arr[p].res,arr[i].op2)==0){
+        strcpy(arr[i].op2,res);
+    }
+}
+
+
+void output(){
+    for(int i =0; i<n; i++){
+        if(!arr[i].flag){
+            printf("\n\n%s, %s, %s, %s",arr[i].op, arr[i].op1,arr[i].op2, arr.res);
+        }
+    }
+}
